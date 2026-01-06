@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Live Coding Template</string>
+    <string name="error">Something went wrong</string>
+    <string name="title">QuickPicks</string>
+    <string name="more">More</string>
+    <string name="less">Less</string>
+</resources>
